@@ -1,0 +1,53 @@
+@import "_mixins";
+@import "_varriables";
+
+.intro {
+    &__inner {
+        padding: 90px 0;
+        margin-top: 50px;
+        @include flex-inner;
+    }
+
+    &__text {
+        width: 600px;
+    }
+
+    &__title {
+        letter-spacing: 0.4px;
+        font-size: $eyn-font-size;
+        line-height: 70px;
+        color: $five-color;
+    }
+
+    &__description {
+        padding: 15px 0;
+        font-size: $font-size-default;
+        color: $five-color;
+    }
+
+    .color-green {
+        color: $third-color;
+    }
+
+    .btn {
+        width: 128px;
+        height: 52px;
+        font-weight: 500;
+        border-radius: 6px;
+        transition-duration: .3s;
+        @include btn-element;
+        background-color: $third-color;
+        color: $second-color;
+        &:hover {
+            background-color: transparent;
+            border: 1px solid $third-color;
+            color: $third-color;
+        }
+    }
+
+    .slide {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+}

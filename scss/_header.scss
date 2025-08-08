@@ -1,0 +1,66 @@
+@import "_mixins";
+@import "_varriables";
+
+.container {
+    @include container;
+}
+
+.header {
+    width: 100%;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    right: 0;
+    background-color: $four-backDrop-color;
+    backdrop-filter: blur(10px);
+
+    &__inner {
+        padding: 25px 0;
+        @include flex-inner;
+        align-items: center;
+    }
+
+    &__list {
+        @include flex-inner;
+        gap: 50px;
+    }
+
+    &__buttons {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+}   
+
+.link {
+    transition-duration: .3s;
+    color: $first-color;
+    &:hover {
+        color: $third-color;
+    }
+}
+
+.btn1 {
+    width: 77px;
+    height: 40px;
+    font-weight: 500;
+    border-radius: 6px;
+    transition-duration: .3s;
+    @include btn-element;
+    background-color: transparent;
+    color: $third-color;
+    &:hover {
+        background-color: $third-color;
+        color: $second-color;
+    }
+}
+
+.btn2 {
+    width: 91px;
+    height: 40px;
+    border-radius: 6px;
+    font-weight: 500;
+    @include btn-element;
+    background-color: $third-color;
+    color: $second-color;
+}
